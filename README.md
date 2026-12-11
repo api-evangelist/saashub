@@ -85,19 +85,21 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Saashub Agentic Access](https://apis.io/agentic-access/saashub/saashub-agentic-access/)
+- [SaaSHub Agentic Access](https://apis.io/agentic-access/saashub/saashub-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [AlternativesResponse](https://apis.io/schemas/saashub/saashub-alternatives-response/)
 - [SaaSHub Product](https://apis.io/schemas/saashub/saashub-product/)
+- [ProductResponse](https://apis.io/schemas/saashub/saashub-product-response/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Saashub Product Structure](https://apis.io/json-structure/saashub/saashub-product-structure/)
+- [SaaSHub Product Structure](https://apis.io/json-structure/saashub/saashub-product-structure/)
 
 #### JSON-LD (1)
 
@@ -115,7 +117,7 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Saashub Get Product Alternatives Example](https://apis.io/examples/saashub/saashub-get-product-alternatives-example/)
+- [SaaSHub Get Product Alternatives Example](https://apis.io/examples/saashub/saashub-get-product-alternatives-example/)
 
 #### Collections (3)
 
@@ -125,36 +127,37 @@ Postman and Open Collection request collections.
 - [SaaSHub Alternatives API](https://apis.io/collections/saashub/open-saashub-alternatives-api/)
 - [SaaSHub Alternatives Products API](https://apis.io/collections/saashub/open-saashub-products-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [SaaSHub — jsonschema rules](https://apis.io/rules/saashub/saashub-jsonschema-spectral-rules/)
+- [SaaSHub API Rules](https://apis.io/rules/saashub/saashub-rules/)
 - [SaaSHub API Rules](https://apis.io/rules/saashub/saashub-spectral-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Saashub Domain Security](https://apis.io/security/saashub/saashub-domain-security/)
+- [SaaSHub Domain Security](https://apis.io/security/saashub/saashub-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Saashub Plans Pricing](https://apis.io/plans/saashub/saashub-plans-pricing/)
+- [SaaSHub Plans Pricing](https://apis.io/plans/saashub/saashub-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Saashub Rate Limits](https://apis.io/rate-limits/saashub/saashub-rate-limits/)
+- [SaaSHub Rate Limits](https://apis.io/rate-limits/saashub/saashub-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Saashub Finops](https://apis.io/finops/saashub/saashub-finops/)
+- [SaaSHub Finops](https://apis.io/finops/saashub/saashub-finops/)
 
 ## Where to find this API
 
@@ -167,18 +170,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 33.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.9** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 51.4 |
+| Contract quality | 58.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 31.6 |
+| Access clarity | 25.5 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 25.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,7 +192,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -201,8 +204,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/saashub/](https://apis.io/providers/saashub/).
 
