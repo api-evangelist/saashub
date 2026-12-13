@@ -127,6 +127,12 @@ Postman and Open Collection request collections.
 - [SaaSHub Alternatives API](https://apis.io/collections/saashub/open-saashub-alternatives-api/)
 - [SaaSHub Alternatives Products API](https://apis.io/collections/saashub/open-saashub-products-api/)
 
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SaaSHub Alternatives Api Overlay](https://apis.io/overlays/saashub/saashub-alternatives-api-overlay/)
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
